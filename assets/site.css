@@ -1,0 +1,8 @@
+
+/* web-only additions: clickable nav + P2 next link */
+.p1 .closing-nav a,.p2 .closing-nav a,.p3 .closing-nav a{text-decoration:none}
+.p1 .closing-nav a:visited,.p2 .closing-nav a:visited,.p3 .closing-nav a:visited{color:inherit}
+.p1 .closing-nav a.nav-item.active,.p2 .closing-nav a.nav-item.active,.p3 .closing-nav a.nav-item.active{color:var(--cream)}
+.p2 .closing-nav .next{margin-left:auto;font-size:20px;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:9px}
+.p2 .closing-nav .next i{display:inline-block;font-family:"Barlow Condensed";font-size:30px;font-weight:500;line-height:.5;color:var(--red);font-style:normal}
+.p1 .closing-nav a:hover,.p2 .closing-nav a:hover,.p3 .closing-nav a:hover{filter:brightness(1.08)}

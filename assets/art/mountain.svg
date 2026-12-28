@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="mg" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0" stop-color="#1B5342"/>
+    <stop offset="0.55" stop-color="#0D3B2E"/>
+    <stop offset="1" stop-color="#082A21"/>
+  </linearGradient>
+  <linearGradient id="peakA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D7C66"/><stop offset="1" stop-color="#164738"/></linearGradient>
+  <linearGradient id="peakB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E6A56"/><stop offset="1" stop-color="#0F3C2E"/></linearGradient>
+  <linearGradient id="peakC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F5745"/><stop offset="1" stop-color="#0A2F25"/></linearGradient>
+  <linearGradient id="river" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8FB9A7"/><stop offset="0.45" stop-color="#E1EEDB"/><stop offset="1" stop-color="#9CC4B0"/></linearGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="#F4D794" stop-opacity=".55"/><stop offset="1" stop-color="#F4D794" stop-opacity="0"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="320" height="440" fill="url(#mg)"/>
+<circle cx="236" cy="92" r="96" fill="url(#halo)"/>
+<circle cx="236" cy="96" r="44" fill="#E9C984"/>
+<circle cx="236" cy="96" r="52" fill="none" stroke="#E9C984" stroke-opacity=".5" stroke-width="1.5"/>
+<path d="M22 122 q9 -10 18 0 M48 103 q7 -8 14 0 M283 142 q7 -8 14 0" fill="none" stroke="#E9C984" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+<!-- distant peaks -->
+<path d="M-8 295 C6 287 10 264 20 249 C28 237 38 232 44 243 C51 256 47 271 57 280 C67 290 78 287 92 271 C104 255 104 231 118 215 C129 202 141 208 147 226 C154 247 151 271 168 280 C180 287 194 274 204 257 C216 238 229 238 235 256 C242 277 243 298 263 305 C281 311 294 291 304 280 C313 270 317 278 320 284 L320 440 L0 440 Z" fill="#2A6250" opacity=".55"/>
+<!-- mid peaks -->
+<path d="M-20 345 C2 326 13 312 21 280 C28 251 36 229 49 229 C64 229 68 259 73 284 C79 313 97 326 116 320 C136 314 138 278 153 253 C163 236 176 237 181 255 C187 278 185 308 203 323 C221 337 237 314 247 290 C256 266 270 259 279 276 C288 297 286 328 303 341 C313 348 320 344 326 339 L326 440 L-20 440 Z" fill="url(#peakA)"/>
+<!-- main front karst cluster -->
+<path d="M-36 440 L-36 349 C-10 336 -1 323 8 292 C17 259 23 245 38 245 C54 245 57 266 62 300 C67 333 82 356 105 356 C127 355 130 318 141 286 C150 259 163 245 176 250 C193 256 190 293 198 321 C207 352 225 354 236 334 C248 310 250 294 261 297 C274 300 271 328 285 346 C298 361 312 362 326 353 L326 440 Z" fill="url(#peakB)"/>
+<!-- front details / river -->
+<path d="M-10 440 C42 419 70 410 108 401 C146 392 161 384 190 380 C230 374 234 365 264 358 C289 352 307 352 332 340 L332 440 Z" fill="#0B2E25"/>
+<path d="M-4 440 C54 420 92 418 124 405 C159 391 176 389 205 382 C235 375 265 373 292 356 C303 349 314 346 328 345 L328 440 Z" fill="url(#river)" opacity=".92"/>
+<path d="M66 420 C104 415 139 407 166 399 M211 390 C246 384 275 378 300 364" fill="none" stroke="#F4EFD9" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+<path d="M-4 440 C44 432 87 430 123 421 C152 414 180 416 206 407 C246 394 282 384 324 369" fill="none" stroke="#F2CC84" stroke-width="1.6" opacity=".35"/>
+<!-- raft -->
+<g transform="translate(153 394) rotate(-4)" opacity=".95">
+  <path d="M0 10 L54 7 L50 13 L4 16 Z" fill="#E9C984"/>
+  <path d="M10 10 L13 -1 M24 9 L27 -4 M38 9 L40 -2 M48 8 L49 0" stroke="#E9C984" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M35 -2 L44 -17 L47 -2 Z" fill="#F7E9C7"/>
+  <path d="M46 -2 L56 -11 L56 -1 Z" fill="#E9C984"/>
+  <path d="M18 0 q4 -8 8 0 q4 -8 8 0" fill="none" stroke="#F7E9C7" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<!-- reeds foreground -->
+<g stroke="#08271F" stroke-width="2.2" fill="none" opacity=".8">
+  <path d="M16 440 C18 414 15 397 18 381 M24 440 C26 420 29 402 27 388 M32 440 C32 424 36 415 40 407"/>
+  <path d="M279 440 C280 420 276 407 274 394 M286 440 C286 423 290 410 292 401 M296 440 C298 427 301 418 306 410"/>
+</g>
+<!-- light grain -->
+<g fill="#FFF3D8" opacity=".35">
+  <circle cx="58" cy="72" r="1.4"/><circle cx="78" cy="92" r=".9"/><circle cx="283" cy="74" r="1.2"/><circle cx="301" cy="116" r=".9"/><circle cx="37" cy="158" r=".8"/>
+</g>
+</svg>
