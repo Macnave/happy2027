@@ -220,3 +220,8 @@ body.anim-page{margin:0;background:radial-gradient(ellipse 65% 45% at 85% 0%,rgb
   .cap-slot{display:block;margin-top:2px;font-size:16px;justify-self:auto}
   .cap-cam{margin-top:4px}
 }
+
+.caption-panel{grid-template-columns:210px minmax(0,1fr)}
+.cap-name{font-size:21px}
+.anim-notes p{flex:1;max-width:none}
+@media(max-width:900px){.caption-panel{grid-template-columns:1fr}.cap-name{font-size:20px}}

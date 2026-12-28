@@ -20,7 +20,7 @@
     { id: 'sea',      no: '03', short: '海队', name: '海队 · 5分钟', slot: '5:30–10:30', start: 23, end: 37, cam: '右移环绕 · 绸浪展开', color: '#FF9D3B' },
     { id: 'young',    no: '04', short: 'Young队', name: 'Young队 · 5分钟', slot: '10:30–15:30', start: 37, end: 51, cam: '跟拍双狮 · 采青定点', color: '#FF7888' },
     { id: 'relay',    no: '05', short: '接力誓词', name: '智囊10人 · 接力誓词', slot: '15:30–17:30 · 2′', start: 51, end: 69, cam: '拉远 · 10人一字排开', color: '#E8CD98' },
-    { id: 'leader',   no: '06', short: 'LEADER', name: '大区 LEADER · 2分钟业务宣读', slot: '17:30–19:30 · 2′', start: 69, end: 84, cam: '绕至正中 · 60人三排合拢', color: '#E8CD98' },
+    { id: 'leader',   no: '06', short: 'LEADER', name: 'LEADER 业务宣读', slot: '17:30–19:30 · 2′', start: 69, end: 84, cam: '绕至正中 · 60人三排合拢', color: '#E8CD98' },
     { id: 'finale',   no: '07', short: '再扬', name: '再扬 · 全员齐誓', slot: '19:30–20:00 + 合影缓冲', start: 84, end: 100, cam: '升空拉远 · 60人成光', color: '#FFE2A8' }
   ];
 
