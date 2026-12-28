@@ -1,8 +1,9 @@
 # 山海无Young｜年会团队风采展示
 
-> 两广海南大区 · 20分钟团队风采展示 · 三张长图 + 手机阅读版
+> 两广海南大区 · 20分钟团队风采展示 · 三张长图 + 手机阅读版 + 一镜到底节目编排动画
 
 **在线访问：** [https://macnave.github.io/happy2027/](https://macnave.github.io/happy2027/)
+**一镜到底动画：** [https://macnave.github.io/happy2027/program-animation.html](https://macnave.github.io/happy2027/program-animation.html)
 
 粤桂琼同心，三产品同行；HR+/HER2+，一个答案——让患者有光。
 
@@ -16,6 +17,16 @@
 | 02 | [分工物料执行表](02_分工物料执行表.html) | 60人登台，61人同频 | [PNG 2160×13756](images/02_分工物料执行表.png) · [JPG](images/02_分工物料执行表.jpg) |
 | 03 | [台词本](03_台词本.html) | 把每一句，说成同一束光 | [PNG 2160×15374](images/03_台词本.png) · [JPG](images/03_台词本.jpg) |
 
+### 一镜到底 · 节目编排动画（SVG）
+
+- **在线播放：** [https://macnave.github.io/happy2027/program-animation.html](https://macnave.github.io/happy2027/program-animation.html)
+- **100 秒 · 7 段 · 60 人 · 0 剪辑**：把 20:00 的节目流程按节奏压缩成 100 秒连续长镜头。
+- 开场先扬 → 山队（广西·桂林）→ 海队（海南）→ Young队（广东·广州）→ 智囊10人接力 → LEADER → 再扬。
+- **纯 SVG + Vanilla JS**：7 组舞台景片、60 位演员、手鼓/旗阵/双狮/绸带/10个接力位/三产品拱形屏全部为矢量元素；没有视频、没有 Canvas、没有第三方库。
+- 镜头不切、只做推拉与环绕；60 位演员按场位换阵：开场 8 人冲台、每队 15 人、其余 45 人后区、合拢三排、终章双环。
+- 可交互：播放 / 暂停、拖动时间轴、1× / 1.5× / 2×、全屏；支持空格、← →、R、F 快捷键。
+- 台词为节选 / 关键句；完整逐字稿见 [台词本](03_台词本.html)。动画为节奏化压缩，非等时再现。
+- 源文件：program-animation.html + assets/animation.css + assets/animation.js；静帧预览 images/anim-preview.jpg。
 另有：
 
 - [目录页 index.html](index.html)：三张长图入口、封面预览、手机阅读版入口。
@@ -91,7 +102,8 @@
 
 ```
 .
-├── index.html                 目录 / 三张长图入口（响应式）
+├── index.html                 目录 / 三张长图 + 一镜到底动画入口（响应式）
+├── program-animation.html      一镜到底节目编排动画播放器（内嵌 SVG）
 ├── reader.html                手机阅读版（响应式）
 ├── 01_节目单.html             节目单长图静态页
 ├── 02_分工物料执行表.html      分工物料执行表长图静态页
@@ -100,10 +112,12 @@
 │   ├── styles.css             三张长图的版式与设计系统
 │   ├── gallery.css / reader.css
 │   ├── site.css               网页专属导航样式
+│   ├── animation.css / animation.js   动画播放器样式 + SVG 场景/时间轴引擎
 │   ├── art/                   原创 SVG：山 / 海 / 醒狮 / 纸纹
 │   └── fonts/                 Noto Serif SC / Noto Sans SC WOFF2 子集 + 拉丁展示字体
 ├── images/
 │   ├── 01_节目单.png / .jpg   等 3 张高清长图（PNG 母版 + JPG 分享版）
+│   ├── anim-preview.jpg        动画静帧预览
 │   └── thumb-01.jpg …         目录预览缩略图
 ├── LICENSE
 └── README.md
@@ -112,6 +126,8 @@
 > 长图页为固定 1080 设计宽度的静态海报，桌面浏览器中居中显示；移动端通过 viewport 适配整屏。手机阅读 / 分享推荐用 [reader.html](reader.html) 或长图 JPG。
 
 ## 视觉与字体
+
+- 动画同为**深色舞台版**：7 组景片对应三地三色；60 位演员用不同色群标识（山绿/海橙/Young红/智囊金/LEADER 米金）；终章 60 人成双环 + 三色光束。
 
 - 主色：广西墨绿 `#0D3B2E` / 海南亮橙 `#FF6B00` / 广州中国红 `#C8102E`；纸色 `#F4EEE2`，金 `#B88943`。
 - 字体：Noto Serif SC / Noto Sans SC（SIL OFL）；Bodoni Moda、Barlow Condensed、DM Sans（SIL OFL，Google Fonts）。
